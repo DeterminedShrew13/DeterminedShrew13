@@ -1,16 +1,20 @@
-## Hi there 👋
+# Good evening, I'm DeterminedShrew13 🎯
 
-<!--
-**DeterminedShrew13/DeterminedShrew13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · native Italian, learning Swedish
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- distributed systems
+- testing
+- web performance
+- 📍 Based in Malaga, Spain
+- 🔭 Currently building a tool that scratches my own itch
+- 🧪 Exploring side projects
+- 📚 Learning Ruby and Perl
+- Into film photography
+- Happiest with a coffee and a blank page
+- `Python`
+- `C#`
+- `Swift & iOS`
+- `Bash`
+- `Swift`
+- `TypeScript, React & Node.js`
+- `Perl`
